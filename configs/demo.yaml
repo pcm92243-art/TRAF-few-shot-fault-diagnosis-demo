@@ -1,0 +1,32 @@
+seed: 42
+
+data:
+  root: data/synthetic
+  image_size: 64
+  num_classes: 4
+
+episode:
+  n_way: 4
+  k_shot: 5
+  q_query: 5
+  train_episodes: 100
+  eval_episodes: 50
+
+model:
+  in_channels: 1
+  feature_dim: 64
+  residual_hidden_dim: 128
+  branch_sources:
+    time: ImageNet-style prior placeholder
+    time_frequency: Places365-style prior placeholder
+    frequency: YFCC100M-style prior placeholder
+
+optim:
+  lr: 0.001
+  weight_decay: 0.0001
+  lambda_residual: 0.001
+  lambda_fusion: 0.0
+
+output:
+  dir: outputs
+  checkpoint: outputs/traf_demo.pt

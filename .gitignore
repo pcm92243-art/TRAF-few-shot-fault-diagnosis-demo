@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Outputs
+outputs/
+checkpoints/
+runs/
+logs/
+
+# Data policy: do not commit private data
+/data/private/
+/data/raw/
+/data/industrial/
+*.pt
+*.pth
+*.ckpt
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
